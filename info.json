@@ -3,6 +3,6 @@
   "type": "game",
   "version": "0.21",
   "dependencies": {
-    "pkg": ["curl", "git", "crunch", "findutils", "gnugrep", "coreutils" ]
+    "pkg": ["curl", "git", "crunch", "findutils", "grep", "coreutils" ]
   }
 }
