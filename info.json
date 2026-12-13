@@ -1,7 +1,7 @@
 {
   "name": "anti-hangman",
   "type": "game",
-  "version": "0.21",
+  "version": "0.22",
   "dependencies": {
     "pkg": ["curl", "git", "crunch", "findutils", "grep", "coreutils" ]
   }
